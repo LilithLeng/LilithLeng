@@ -3,7 +3,7 @@
 🎯 **Data & Business Analyst | SQL · Python · Power BI | Insight Delivery · ETL Pipelines**  
 📍 Auckland, New Zealand  
 
-🌐 [Portfolio Website](https://lilithleng.github.io/) | 💼 [LinkedIn](https://www.linkedin.com/in/lilith-leng/) | 🐙 [GitHub](https://github.com/LilithLeng)  
+🌐 [Portfolio Website](https://lilithleng.github.io/) | 💼 [LinkedIn](https://www.linkedin.com/in/lilith-leng/) | 🐙 [GitHub Projects](https://github.com/LilithLeng?tab=repositories)  
 
 ---
 
