@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hi there, I'm Lilith!
 
-<!--
-**LilithLeng/LilithLeng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 **Data & Business Analyst | SQL · Python · Power BI | Insight Delivery · ETL Pipelines**  
+📍 Auckland, New Zealand  
 
-Here are some ideas to get you started:
+🌐 [Portfolio Website](https://lilithleng.github.io/) | 💼 [LinkedIn](https://www.linkedin.com/in/lilith-leng/) | 🐙 [GitHub](https://github.com/LilithLeng)  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💡 About Me
+
+Kia Ora! I'm Lilith :)
+A curious mind with a love for turning messy data into clear stories...
+
+
+💻 I specialize in:
+
+
+---
+
+## 🛠️ Tech Stack
+
+
+
+---
+
+## 📬 Let's Connect!
+
+Feel free to reach out if you want to collaborate on IT automation, data projects, or just chat about technology!
+
+📧 **Email:** [lengling0626@gmail.com](mailto:lengling0626@gmail.com)  
+💼 **LinkedIn:** [linkedin.com/in/markandrewmarquez](https://www.linkedin.com/in/lilith-leng/)  
+
+🚀 *"Always learning. Always improving. Building a smarter future through IT automation and data-driven solutions."*
